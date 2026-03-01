@@ -1,0 +1,180 @@
+/*
+Theme Name: Flatsome Child
+Description: This is a child theme for Flatsome Theme
+Author: UX Themes
+Template: flatsome
+Version: 3.0
+*/
+
+/*************** ADD CUSTOM CSS HERE.   ***************/
+
+
+@media only screen and (max-width: 48em) {
+    /*************** ADD MOBILE ONLY CSS HERE  ***************/
+
+
+}
+
+.mh-info-icon {
+    display: table-cell;
+    vertical-align: middle;
+}
+
+.mh-info-icon>span {
+    font-size: 32px;
+    vertical-align: middle;
+    margin-right: 15px;
+    color: var(--primary-color);
+}
+
+.mh-info-icon>.mh-content {
+    display: inline-block;
+    vertical-align: middle;
+    line-height: 1.4;
+}
+
+
+/* Menu */
+#wide-nav {
+    position: absolute;
+    left: 0;
+    right: 0;
+    width: 100%;
+    -webkit-transform: translateZ(0px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    background: -webkit-linear-gradient(to top, transparent 0, rgba(0, 0, 0, 0.5) 100%) repeat-x;
+    background: -moz-linear-gradient(to top, transparent 0, rgba(0, 0, 0, 0.5) 100%) repeat-x;
+    background: -o-linear-gradient(to top, transparent 0, rgba(0, 0, 0, 0.5) 100%) repeat-x;
+    background: linear-gradient(to top, transparent 0, rgba(0, 0, 0, 0.5) 100%) repeat-x;
+}
+
+.mh-menu-home {
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+    padding-right: 35px !important;
+    margin-right: 15px !important;
+    font-size: 30px;
+    line-height: 80px;
+}
+
+.mh-menu-home a {
+    padding: 0 !important;
+}
+
+.mh-menu-home span {
+    position: relative;
+    top: 0 !important;
+}
+
+#wide-nav .header-bottom-nav>li {
+    margin: 0;
+    line-height: 79px;
+}
+
+#wide-nav .cart-item i,
+#wide-nav .header-search i {
+    color: var(--primary-color);
+}
+
+#wide-nav .cart-item .nav-dropdown {
+    background-color: #fff;
+    border: 0;
+}
+
+#wide-nav .header-bottom-nav>li p {
+    line-height: 1.3;
+    color: #000;
+    font-size: 14px;
+}
+
+#wide-nav .header-bottom-nav>li>a {
+    padding: 0 20px;
+}
+
+#wide-nav .flex-right .header-bottom-nav>li {
+    padding: 0 15px;
+}
+
+#wide-nav .flex-right .header-bottom-nav>li:not(:first-child) {
+    border-left: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+#wide-nav .social-icons a {
+    width: 32px;
+    height: 32px;
+    text-align: center;
+    line-height: 32px;
+    background-color: rgba(255, 255, 255, 0.4) !important;
+    float: left;
+    margin-left: 10px;
+    -webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    -ms-border-radius: 2px;
+    -o-border-radius: 2px;
+    border-radius: 2px;
+    border: 0;
+}
+
+#wide-nav .social-icons a i {
+    color: #000000 !important;
+}
+
+#wide-nav .social-icons a:hover {
+    background-color: var(--primary-color) !important;
+}
+
+span.ti-home {
+
+    color: var(--primary-color);
+
+}
+
+#wide-nav .header-bottom-nav>li>a {
+    color: #ffffff;
+}
+
+#wide-nav .header-bottom-nav>li>a:hover {
+    color: var(--primary-color);
+}
+
+
+/* Slider */
+.mh-banner h3,
+.mh-banner p {
+    margin: 0;
+    line-height: 1.4 !important;
+}
+
+.mh-banner .button {
+    min-height: 45px;
+    line-height: 45px;
+    padding: 0 30px;
+    font-weight: 400;
+}
+
+.mh-button-underline span {
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.mh-font-title-size-x-large {
+    font-size: 36px !important;
+}
+
+.alt-font {
+    font-family: K2D, sans-serif;
+}
+
+.mh-color-primary {
+    color: var(--primary-color) !important;
+}
+
+.mh-button-underline span {
+    border-bottom: 2px solid var(--primary-color) !important;
+}
+
+.gap-element {
+    padding-top: 25px !important;
+}
+
+.text-box.banner-layer {
+    left: 2% !important;
+}

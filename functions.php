@@ -1,0 +1,13 @@
+<?php
+// Add custom Theme Functions here
+
+function flatsome_child_enqueue_icons() {
+    
+    // 1. Chèn Font Awesome 6 (Bản miễn phí mới nhất)
+    wp_enqueue_style('font-awesome-6', 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css', array(), '6.4.2', 'all');
+
+    // 2. Chèn Themify Icons
+    wp_enqueue_style('themify-icons', 'https://cdn.jsdelivr.net/gh/lykmapipo/themify-icons@0.1.2/css/themify-icons.css', array(), '0.1.2', 'all');
+
+}
+add_action('wp_enqueue_scripts', 'flatsome_child_enqueue_icons');
