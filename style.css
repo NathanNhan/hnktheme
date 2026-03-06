@@ -624,3 +624,26 @@ input.mh-input[type='date']::placeholder {
     width: 100%;
     right: 970px;
 }
+/* câu chuyện của tôi */
+.section-title-normal {
+    border-bottom: 0 !important;
+}
+
+.section-title-normal span {
+    border-bottom: 0 !important;
+}
+
+.accordion-item:first-child .accordion-title {
+    border-top: 0 !important;
+}
+
+i.icon-angle-down {
+    color: var(--primary-color) !important;
+}
+
+span.section-title-main {
+    font-weight: bold;
+}
+.my-story .section-title-container {
+    margin-bottom: 0 !important;
+}
