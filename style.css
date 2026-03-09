@@ -624,6 +624,7 @@ input.mh-input[type='date']::placeholder {
     width: 100%;
     right: 970px;
 }
+
 /* câu chuyện của tôi */
 .section-title-normal {
     border-bottom: 0 !important;
@@ -644,6 +645,220 @@ i.icon-angle-down {
 span.section-title-main {
     font-weight: bold;
 }
+
 .my-story .section-title-container {
     margin-bottom: 0 !important;
+}
+
+
+
+/* Tabs */
+.mh-all-tabs ul.nav>li {
+    margin: 0;
+}
+
+.mh-all-tabs ul.nav>li::after {
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 10px solid;
+    bottom: 40px;
+    content: "";
+    height: 0;
+    left: 50%;
+    margin-left: -10px;
+    position: absolute;
+    width: 0;
+    -webkit-opacity: 0;
+    -khtml-opacity: 0;
+    -moz-opacity: 0;
+    opacity: 0;
+    -ms-filter: progid:DXImageTransform.Microsoft.Alpha(opacity=0);
+    filter: alpha(opacity=0);
+    visibility: hidden;
+}
+
+.mh-all-tabs ul.nav>li.active::after {
+    border-top-color: var(--primary-color);
+    opacity: 1;
+    visibility: visible;
+}
+
+.mh-all-tabs ul.nav>li>a {
+    text-transform: capitalize;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 20px 30px;
+    border: none;
+    background-color: #ffffff;
+    margin: 0 15px 50px 15px;
+    min-width: 150px;
+    -webkit-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    -moz-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    -ms-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    -o-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    justify-content: center;
+    flex-direction: column-reverse;
+}
+
+.mh-all-tabs ul.nav>li.active a {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+.mh-all-tabs ul.nav>li>a::before {
+    display: none;
+}
+
+.mh-all-tabs ul.nav>li>a::after {
+    font-family: 'themify';
+    speak: none;
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.mh-all-tabs ul.nav>li:nth-child(1)>a::after {
+    content: "\e700";
+}
+
+.mh-all-tabs ul.nav>li:nth-child(2)>a::after {
+    content: "\e642";
+}
+
+.mh-all-tabs ul.nav>li:nth-child(3)>a::after {
+    content: "\e673";
+}
+
+
+/* Blog */
+.mh-gird-blog>.col.post-item>.col-inner {
+    background-color: #fff;
+    -webkit-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    -moz-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    -ms-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    -o-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.mh-gird-blog>.col.post-item .blog-post-inner .post-title {
+    margin: 0 0 10px;
+
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    line-height: 1.4;
+    max-height: 50px;
+    overflow: hidden;
+}
+
+.mh-gird-blog>.col.post-item .blog-post-inner .post-meta,
+.mh-gird-blog>.col.post-item .blog-post-inner .from_the_blog_excerpt {
+    margin: 0 0 10px;
+    color: #777;
+    font-size: 13px;
+    opacity: 1;
+}
+
+/* Price */
+.mh-table-price .pricing-table {
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.mh-table-price .pricing-table .title,
+.mh-table-price .pricing-table .price,
+.mh-table-price .pricing-table .description {
+    padding: 0;
+    line-height: 1.4;
+}
+
+.mh-table-price .pricing-table-header {
+    padding: 45px 0;
+}
+
+.mh-table-price .pricing-table .title {
+    background-color: #fff;
+    border: 0;
+    text-transform: initial;
+    color: #333333;
+    font-weight: 500;
+    font-size: 24px;
+}
+
+.mh-table-price .pricing-table .price {
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 41px;
+}
+
+.mh-table-price .pricing-table .description {
+    font-size: 14px;
+    color: #777;
+}
+
+.mh-table-price .pricing-table-items {
+    padding: 20px 25px;
+    position: relative;
+}
+
+.mh-table-price .pricing-table-items::after {
+    content: "";
+    position: absolute;
+    height: 2px;
+    background-color: rgba(0, 0, 0, 0.1);
+    left: 30px;
+    right: 30px;
+    top: -5px;
+}
+
+.mh-table-price .pricing-table-items .bullet-item {
+    border: 0;
+    font-size: 13px;
+    color: #777;
+}
+
+.mh-table-price .pricing-table-items .button {
+    font-weight: normal;
+    margin: 20px 0 !important;
+    min-width: 150px;
+    padding: 4px 0;
+}
+
+.mh-table-price .mh-featured .pricing-table {
+    border-color: var(--primary-color) !important;
+}
+
+.mh-table-price-1 .pricing-table {
+    border-right: 0;
+}
+
+.mh-table-price-3 .pricing-table,
+.mh-table-price-4 .pricing-table {
+    border-left: 0;
+}
+
+.mh-table-price .mh-featured .pricing-table-header,
+.mh-table-price .mh-featured .pricing-table .title,
+.mh-table-price .mh-featured .pricing-table-items::after {
+    background-color: var(--primary-color) !important;
+}
+
+.mh-featured {
+    border: 2px solid var(--primary-color) !important;
+}
+
+.mh-featured .title.uppercase.strong {
+    background: transparent !important;
+}
+
+.mh-featured .pricing-table-header .title,
+.mh-featured .pricing-table-header .price,
+.mh-featured .pricing-table-header .description {
+    color: #FFF !important;
 }
