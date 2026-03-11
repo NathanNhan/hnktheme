@@ -484,7 +484,7 @@ input.mh-input[type='date']::placeholder {
     -ms-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
     -o-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
-    background-color: #FFF !important;
+    background-color: #FFF;
 }
 
 .mh-col-border-bold>.col-inner {
@@ -862,3 +862,41 @@ span.section-title-main {
 .mh-featured .pricing-table-header .description {
     color: #FFF !important;
 }
+
+/* product image box */
+.box-text-products {
+    background-color: #fff;
+}
+
+.box-text-products p.name.product-title.woocommerce-loop-product__title {
+    font-size: 18px;
+    color: #3a3a3a;
+}
+
+.box-text-products bdi {
+    color: gray !important;
+}
+
+/* Why chose us ... */
+.mh-section-introduce p {
+    color: #777;
+    font-size: 14px;
+}
+
+.mh-col-icon-services>.col-inner {
+    -webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    -ms-border-radius: 2px;
+    -o-border-radius: 2px;
+    border-radius: 2px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.mh-col-icon-services>.col-inner span {
+    color: var(--primary-color);
+    font-size: 32px;
+}
+
