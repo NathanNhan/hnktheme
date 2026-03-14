@@ -944,3 +944,82 @@ span.section-title-main {
     top: -5px;
     right: 15px;
 }
+
+
+/* Testimonial */
+.mh-col-testimonial>.col-inner {
+    -webkit-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    -moz-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    -ms-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    -o-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.mh-col-testimonial .box-text {
+    padding-bottom: 0 !important;
+}
+
+.mh-slider-testimonial .col.medium-8 {
+    padding: 0 !important;
+}
+
+.mh-col-testimonial>.col-inner::before {
+    background-color: #ffffff;
+    bottom: -14px;
+    content: "";
+    height: 30px;
+    right: 0;
+    position: absolute;
+    width: 30px;
+    -webkit-transform: skewY(45deg);
+    -ms-transform: skewY(45deg);
+    -o-transform: skewY(45deg);
+    transform: skewY(45deg);
+    -webkit-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+    -moz-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+    -ms-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+    -o-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05)
+}
+
+.mh-slider-testimonial button.flickity-button {
+    background-color: var(--primary-color);
+    -webkit-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    -moz-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    -ms-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    -o-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    -webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    -ms-border-radius: 2px;
+    -o-border-radius: 2px;
+    border-radius: 2px;
+    opacity: 1 !important;
+    position: absolute;
+    right: -50px;
+    min-width: 50px;
+    max-height: 120px;
+}
+
+.mh-slider-testimonial button.flickity-button:hover {
+    background-color: #333;
+}
+
+.mh-slider-testimonial button.flickity-button svg {
+    padding: 30%;
+}
+
+.mh-slider-testimonial button.flickity-button.next {
+    top: 0;
+}
+
+.mh-slider-testimonial button.flickity-button.previous {
+    bottom: 0;
+    left: auto;
+    margin-top: 30px;
+}
+
+.mh-slider-testimonial .flickity-prev-next-button:hover svg,
+.mh-slider-testimonial .flickity-prev-next-button:hover .arrow {
+    fill: #fff !important;
+}
