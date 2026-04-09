@@ -1086,3 +1086,14 @@ button.flickity-button.flickity-prev-next-button.previous {
     padding: 0 30px;
 }
 
+.wpcf7-spinner {
+    display: none;
+}
+
+.mh-register-email .wpcf7-form-control-wrap input {
+    height: 2.75rem !important;
+}
+
+.mh-register-email span.wpcf7-form-control-wrap {
+    flex-basis: 90%;
+}
