@@ -1097,3 +1097,52 @@ button.flickity-button.flickity-prev-next-button.previous {
 .mh-register-email span.wpcf7-form-control-wrap {
     flex-basis: 90%;
 }
+
+
+.menu-footer {
+    color: #ffffff !important;
+}
+
+.ux-menu-link.flex.menu-item {
+    pointer-events: none !important;
+}
+
+.col.mh-col-before-footer {
+    padding-block: 25px !important;
+}
+
+
+.mh-footer-title .section-title,
+.mh-footer-title .section-title-main {
+    padding: 0;
+    border: 0;
+    margin: 0;
+
+    font-weight: 400;
+    font-style: normal;
+    text-transform: initial;
+}
+
+.mh-footer-title .section-title-main::before {
+    background-color: rgba(255, 255, 255, 0.1);
+    content: "";
+    height: 1px;
+    left: 50px;
+    right: 0;
+    position: absolute;
+    bottom: -12px;
+}
+
+.mh-footer-title .section-title-main::after {
+    background-color: var(--primary-color);
+    content: "";
+    height: 3px;
+    left: 0;
+    width: 40px;
+    position: absolute;
+    bottom: -13px;
+}
+
+span.section-title-main {
+    color: #FFF;
+}
