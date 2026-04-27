@@ -1103,8 +1103,9 @@ button.flickity-button.flickity-prev-next-button.previous {
     color: #ffffff !important;
 }
 
-.ux-menu-link.flex.menu-item {
-    pointer-events: none !important;
+.ux-menu-link.flex.menu-item:hover a {
+    color: #ffffff !important;
+    
 }
 
 .col.mh-col-before-footer {
@@ -1145,4 +1146,99 @@ button.flickity-button.flickity-prev-next-button.previous {
 
 span.section-title-main {
     color: #FFF;
+}
+
+.mh-footer-title .section-title,
+.mh-footer-title .section-title-main {
+    padding: 0;
+    border: 0;
+    margin: 0;
+
+    font-weight: 400;
+    font-style: normal;
+    text-transform: initial;
+}
+
+.mh-footer-title .section-title-main::before {
+    background-color: rgba(255, 255, 255, 0.1);
+    content: "";
+    height: 1px;
+    left: 50px;
+    right: 0;
+    position: absolute;
+    bottom: -12px;
+}
+
+.mh-footer-title .section-title-main::after {
+    background-color: var(--primary-color);
+    content: "";
+    height: 3px;
+    left: 0;
+    width: 40px;
+    position: absolute;
+    bottom: -13px;
+}
+
+.mh-col-footer p,
+.mh-col-footer a {
+    font-size: 13px;
+}
+
+.mh-col-footer p {
+    color: #777;
+}
+
+.mh-col-footer a {
+    color: #cccccc !important;
+}
+
+.mh-col-footer a:hover {
+    color: #fff !important;
+}
+
+.mh-col-footer a.button {
+    border-radius: 3px;
+    text-transform: initial;
+    font-weight: 500;
+    min-height: 50px;
+    line-height: 50px;
+    padding: 0 30px;
+    color: #fff !important;
+}
+
+.mh-col-footer .col.post-item .box-image {
+    display: none;
+}
+
+.mh-col-footer .col.post-item .mh-button-readmore {
+    display: none;
+}
+
+.mh-col-footer .col.post-item .post-title {
+    font-weight: normal;
+    font-size: 13px;
+    color: #cccccc;
+    margin: 0 0 10px;
+}
+
+.mh-col-footer .col.post-item .post-meta {
+    color: #777;
+    font-size: 13px;
+}
+
+.mh-col-footer .col.post-item .post-meta::before {
+    content: "\f073";
+    display: inline-block;
+    font-style: normal;
+    font-variant: normal;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    margin-right: 7px;
+}
+
+.mh-col-footer .col.post-item:hover h5 {
+    color: #ffffff !important;
+
 }

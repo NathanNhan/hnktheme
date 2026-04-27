@@ -11,3 +11,16 @@ function flatsome_child_enqueue_icons() {
 
 }
 add_action('wp_enqueue_scripts', 'flatsome_child_enqueue_icons');
+
+
+
+add_action( 'flatsome_blog_post_after', 'trongnhandev_add_view_more_button', 10 );
+function trongnhandev_add_view_more_button() {
+    ?>
+    <div class="view-more-container" style="margin-top: 15px;">
+        <a href="<?php the_permalink(); ?>" class="button primary is-outline is-small">
+            Xem thêm
+        </a>
+    </div>
+    <?php
+}
