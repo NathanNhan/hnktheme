@@ -1105,7 +1105,7 @@ button.flickity-button.flickity-prev-next-button.previous {
 
 .ux-menu-link.flex.menu-item:hover a {
     color: #ffffff !important;
-    
+
 }
 
 .col.mh-col-before-footer {
@@ -1242,3 +1242,8 @@ span.section-title-main {
     color: #ffffff !important;
 
 }
+
+.absolute-footer.dark.medium-text-center.small-text-center {
+    display: none !important;
+}
+
