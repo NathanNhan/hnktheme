@@ -1374,3 +1374,20 @@ span.section-title-main {
 .back-to-top {
     display: none !important;
 }
+
+/* custom css shop page */
+nav.woocommerce-breadcrumb.breadcrumbs.uppercase {
+    font-size: 12px !important;
+}
+
+nav.woocommerce-breadcrumb.breadcrumbs.uppercase a {
+    color: #00bac9 !important;
+}
+
+.page-title .text-center {
+    text-align: left !important;
+}
+
+.text-center>div {
+    margin-inline: 0 !important;
+}
