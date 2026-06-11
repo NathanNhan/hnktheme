@@ -1391,3 +1391,110 @@ nav.woocommerce-breadcrumb.breadcrumbs.uppercase a {
 .text-center>div {
     margin-inline: 0 !important;
 }
+
+
+/**
+ * Sidebar
+ */
+span.widget-title {
+
+    font-weight: 400;
+    font-style: normal;
+    text-transform: initial;
+    display: block;
+    position: relative;
+    font-size: 24px;
+    margin-bottom: 35px;
+}
+
+span.widget-title::before {
+    background-color: rgba(0, 0, 0, 0.1);
+    content: "";
+    height: 1px;
+    left: 50px;
+    right: 0;
+    position: absolute;
+    bottom: -12px;
+}
+
+span.widget-title::after {
+    background-color: var(--primary-color);
+    content: "";
+    height: 3px;
+    left: 0;
+    width: 40px;
+    position: absolute;
+    bottom: -13px;
+}
+
+.widget {
+    margin-bottom: 50px;
+}
+
+.widget .is-divider {
+    display: none;
+}
+
+.widget ul.menu>li:not(:first-child) {
+    border-top: 1px dashed #ececec;
+}
+
+.widget a,
+.widget p {
+    font-size: 13px;
+}
+
+.flatsome_recent_posts .recent-blog-posts-li .flex-col.mr-half .badge .badge-inner {
+    border-radius: 99px;
+}
+
+button.ux-search-submit.submit-button.secondary.button.icon.mb-0 {
+    background-color: #d26e4b;
+}
+
+
+
+/* ===== Responesive ===== */
+/**
+ * Tablet + Mobile
+ */
+@media only screen and (min-width: 320px) and (max-width: 860px) {
+
+    /* Header */
+    .mh-menu-home span {
+        left: 25px;
+    }
+
+    /* Homepage */
+    /* Äá»‘i tÃ¡c ... */
+    .mh-col-title-partner::after {
+        display: none;
+    }
+
+    .mh-col-title-partner .section-title {
+        justify-content: center;
+    }
+
+    /* Ã kiáº¿n ... */
+    .mh-slider-testimonial button.flickity-button {
+        display: none;
+    }
+
+    /* Footer */
+    .mh-col-before-footer>.col-inner {
+        padding: 0 !important;
+    }
+
+}
+
+/**
+ * Tablet
+ */
+@media only screen and (min-width: 426px) and (max-width: 860px) {}
+
+/**
+ * Mobile
+ */
+@media only screen and (min-width: 320px) and (max-width: 425px) {}
+
+@media only screen and (max-width: 320px) {}
