@@ -1452,6 +1452,13 @@ button.ux-search-submit.submit-button.secondary.button.icon.mb-0 {
     background-color: #d26e4b;
 }
 
+input.wpcf7-form-control.wpcf7-submit.has-spinner.mh-email-submit {
+    margin-right: 0 !important;
+}
+
+.mh-register-email span.wpcf7-form-control-wrap {
+    flex-basis: 100% !important;
+}
 
 
 /* ===== Responesive ===== */

@@ -24,3 +24,12 @@ function trongnhandev_add_view_more_button() {
     </div>
     <?php
 }
+
+
+add_action('woocommerce_before_main_content', 'add_hero_section_to_product_page', 5);
+function add_hero_section_to_product_page() {
+    if ( is_product() ) {
+        // Thay 'slug-ux-block-cua-ban' bằng Slug thực tế của UX Block Hero
+        echo do_shortcode('[block id="page-header"]'); 
+    }
+}
